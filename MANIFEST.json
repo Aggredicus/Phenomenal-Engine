@@ -105,6 +105,11 @@
     "sha256": "765091be9ea978c1c1d90ceee27bc26823dfca3b13b1aad446b6f8e79b53fb69"
   },
   {
+    "path": "docs/PLUGIN_PILOT.md",
+    "bytes": 2555,
+    "sha256": "850af96a87ae98c09e9085a76a60029eb18aec45847bf684ed1ce911771dc49e"
+  },
+  {
     "path": "docs/action_adjudication.md",
     "bytes": 8454,
     "sha256": "e1e2d0b8317c6f68a62ddb17bcffb3a6901b688bf73c0f7dab61c965135d62c9"
@@ -395,6 +400,11 @@
     "sha256": "266a2b1ffbca1a3023041f1089eb0f78727c19f9dd74798b6d4f2763fdae6b54"
   },
   {
+    "path": "phenomenal_engine/plugin_pilot.py",
+    "bytes": 9430,
+    "sha256": "1ab52e58c57f10e36f849cb538bc7104eb7fa26e82001a92c9c16be1f48c124e"
+  },
+  {
     "path": "phenomenal_engine/probability.py",
     "bytes": 4372,
     "sha256": "90ffc0419869b2473cc60737292bc03bc2299c5ab3b3c7521132798f7ed44a6d"
@@ -548,6 +558,11 @@
     "path": "tests/test_physics.py",
     "bytes": 484,
     "sha256": "6c72f9884d41f6707268cd99f174f6fb1b06055112710a9c08445cadca695ee3"
+  },
+  {
+    "path": "tests/test_plugin_pilot.py",
+    "bytes": 4033,
+    "sha256": "93076dac2c717495066937570447c0b0b6f325206d9c61e3075c65a4df3c6d74"
   },
   {
     "path": "tests/test_probability.py",
